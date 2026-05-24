@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/app/">
+    <Project Path="app/EquipmentRental.csproj" />
+  </Folder>
+</Solution>
